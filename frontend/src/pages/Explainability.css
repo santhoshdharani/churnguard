@@ -1,0 +1,447 @@
+
+.explainability-page {
+  width: 100%;
+}
+
+.explainability-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.explainability-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  background: #e9f1ff;
+  color: #2866db;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.explainability-refresh {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid #dce4f0;
+  border-radius: 8px;
+  background: white;
+  color: #3978e8;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.explainability-refresh:hover {
+  background: #f0f5ff;
+}
+
+.explainability-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 22px;
+}
+
+.explainability-stat-card {
+  padding: 20px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.explainability-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.explainability-stat-top > span {
+  color: #8490a3;
+  font-size: 11px;
+}
+
+.explainability-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.explainability-icon.blue {
+  background: #e9f1ff;
+  color: #2866db;
+}
+
+.explainability-icon.red {
+  background: #fff0f0;
+  color: #dc5555;
+}
+
+.explainability-icon.green {
+  background: #e9f9f0;
+  color: #20a46b;
+}
+
+.explainability-icon.purple {
+  background: #f1edff;
+  color: #8665d8;
+}
+
+.explainability-stat-card h2 {
+  margin-top: 17px;
+  color: #172033;
+  font-size: 26px;
+  overflow-wrap: anywhere;
+}
+
+.explainability-stat-card h2.strongest-feature {
+  font-size: 17px;
+}
+
+.explainability-stat-card p {
+  margin-top: 6px;
+  color: #98a2b2;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.explainability-card {
+  margin-bottom: 21px;
+  padding: 23px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.explainability-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.explainability-card-heading h3 {
+  color: #26334a;
+  font-size: 14px;
+}
+
+.explainability-card-heading p {
+  margin-top: 6px;
+  color: #98a2b2;
+  font-size: 11px;
+}
+
+/* Top feature list */
+
+.top-feature-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.top-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 4px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.top-feature-item:last-child {
+  border-bottom: none;
+}
+
+.feature-rank {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: #edf3ff;
+  color: #3978e8;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.feature-information {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+}
+
+.feature-information strong {
+  color: #26334a;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.feature-information span {
+  color: #98a2b2;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.feature-coefficient {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.feature-coefficient.positive {
+  color: #dc5555;
+}
+
+.feature-coefficient.negative {
+  color: #20a46b;
+}
+
+/* Feature meaning cards - NEW */
+
+.feature-meaning-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.feature-meaning-card {
+  min-width: 0;
+  padding: 18px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 11px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-meaning-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 16px rgba(30, 50, 80, 0.06);
+}
+
+.feature-meaning-card h4 {
+  margin-bottom: 9px;
+  color: #26334a;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.feature-meaning-card p {
+  color: #748197;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.feature-meaning-card .meaning-positive {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+  padding: 6px 9px;
+  background: #fff0f0;
+  color: #d34d4d;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.feature-meaning-card .meaning-negative {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+  padding: 6px 9px;
+  background: #e9f9f0;
+  color: #159b60;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Influence charts */
+
+.influence-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.influence-chart-grid .explainability-card {
+  min-width: 0;
+}
+
+.influence-chart {
+  width: 100%;
+  min-width: 0;
+}
+
+.no-feature-message {
+  padding: 25px 10px;
+  color: #8490a3;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Feature table */
+
+.explainability-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.explainability-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.explainability-table th {
+  padding: 14px 12px;
+  background: #f7f9fc;
+  color: #8490a3;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.explainability-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf0f5;
+  color: #536176;
+  font-size: 12px;
+}
+
+.explainability-table td strong {
+  color: #26334a;
+}
+
+.influence-label {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.influence-positive {
+  background: #fff0f0;
+  color: #d34d4d;
+}
+
+.influence-negative {
+  background: #e9f9f0;
+  color: #159b60;
+}
+
+/* Explanation note */
+
+.explainability-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  margin-bottom: 20px;
+  background: #f0f5ff;
+  border: 1px solid #dce9ff;
+  border-radius: 10px;
+}
+
+.explainability-note-icon {
+  color: #3978e8;
+  flex-shrink: 0;
+}
+
+.explainability-note strong {
+  color: #344158;
+  font-size: 12px;
+}
+
+.explainability-note p {
+  margin-top: 7px;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.explainability-error {
+  margin-top: 22px;
+  padding: 18px;
+  border: 1px solid #f5c6c6;
+  border-radius: 10px;
+  background: #fff1f1;
+  color: #b42318;
+  font-size: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 1050px) {
+  .explainability-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .influence-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .explainability-header-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .explainability-card {
+    padding: 15px;
+  }
+
+  .explainability-stats {
+    gap: 12px;
+  }
+
+  .explainability-stat-card {
+    padding: 14px;
+  }
+
+  .explainability-stat-card h2 {
+    font-size: 21px;
+  }
+
+  .explainability-stat-card h2.strongest-feature {
+    font-size: 14px;
+  }
+
+  .top-feature-item {
+    gap: 9px;
+  }
+
+  .feature-information span {
+    font-size: 9px;
+  }
+
+  .feature-meaning-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .feature-meaning-card {
+    padding: 15px;
+  }
+
+  .influence-chart {
+    margin-left: -8px;
+    width: calc(100% + 8px);
+  }
+}

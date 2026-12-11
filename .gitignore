@@ -1,0 +1,51 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database and runtime files
+backend/prediction_history.db
+*.sqlite
+*.sqlite3
+
+# Ignore unused trained models; keep deployed model
+ml/models/*.pkl
+!ml/models/logistic_regression_model.pkl
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Git
+
+# Original raw dataset (download separately if needed)
+data/raw/Remove-Item frontend\README.md
+
+# Original raw dataset
+data/raw/

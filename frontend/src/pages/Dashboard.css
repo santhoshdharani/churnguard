@@ -1,0 +1,492 @@
+
+.dashboard-page {
+  width: 100%;
+}
+
+.dashboard-refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 0 13px;
+  border: 1px solid #e3e8f0;
+  border-radius: 7px;
+  background: white;
+  color: #536176;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dashboard-refresh:hover:not(:disabled) {
+  border-color: #3978e8;
+  color: #2866db;
+  background: #f7faff;
+}
+
+.dashboard-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dashboard-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 22px;
+}
+
+.dashboard-metric-card {
+  min-width: 0;
+  padding: 20px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(30, 50, 80, 0.06);
+}
+
+.dashboard-metric-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.dashboard-metric-top > span {
+  color: #8490a3;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.dashboard-metric-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 9px;
+}
+
+.dashboard-metric-icon.blue {
+  color: #2866db;
+  background: #e9f1ff;
+}
+
+.dashboard-metric-icon.red {
+  color: #d65b55;
+  background: #fff0ef;
+}
+
+.dashboard-metric-icon.green {
+  color: #159b60;
+  background: #e9f9f0;
+}
+
+.dashboard-metric-icon.orange {
+  color: #d58a24;
+  background: #fff3e5;
+}
+
+.dashboard-metric-icon.purple {
+  color: #8665d8;
+  background: #f1edff;
+}
+
+.dashboard-metric-icon.teal {
+  color: #168c91;
+  background: #e5f7f7;
+}
+
+.dashboard-metric-card h2 {
+  margin-top: 16px;
+  color: #172033;
+  font-size: 25px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-metric-card p {
+  margin-top: 6px;
+  color: #98a2b2;
+  font-size: 10px;
+}
+
+.dashboard-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.dashboard-chart-card {
+  min-width: 0;
+  padding: 22px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+}
+
+.dashboard-chart-heading {
+  margin-bottom: 15px;
+}
+
+.dashboard-chart-heading h3 {
+  color: #26334a;
+  font-size: 14px;
+}
+
+.dashboard-chart-heading p {
+  margin-top: 6px;
+  color: #98a2b2;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Contract performance */
+
+.dashboard-contract-section,
+.dashboard-payment-section {
+  padding: 22px;
+  margin-bottom: 20px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+}
+
+.dashboard-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dashboard-section-icon,
+.dashboard-payment-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #e9f1ff;
+  color: #2866db;
+}
+
+.dashboard-payment-icon {
+  background: #f1edff;
+  color: #8665d8;
+}
+
+.dashboard-section-heading h3 {
+  color: #26334a;
+  font-size: 14px;
+}
+
+.dashboard-section-heading p {
+  margin-top: 5px;
+  color: #98a2b2;
+  font-size: 10px;
+}
+
+.dashboard-contract-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dashboard-contract-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.dashboard-contract-table th {
+  padding: 13px 12px;
+  background: #f7f9fc;
+  color: #8490a3;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.dashboard-contract-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf0f5;
+  color: #536176;
+  font-size: 11px;
+}
+
+.dashboard-contract-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.dashboard-contract-table tbody tr:hover {
+  background: #fafbfd;
+}
+
+.dashboard-contract-table .contract-name {
+  color: #26334a;
+  font-weight: 600;
+}
+
+.dashboard-contract-table .contract-rate {
+  color: #26334a;
+  font-weight: 700;
+}
+
+.contract-risk {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.contract-risk.high {
+  background: #fff0ef;
+  color: #d65b55;
+}
+
+.contract-risk.medium {
+  background: #fff4e5;
+  color: #c78320;
+}
+
+.contract-risk.low {
+  background: #e9f9f0;
+  color: #159b60;
+}
+
+/* Payment analysis */
+
+.dashboard-payment-chart {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* Business insights */
+
+.dashboard-insights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.dashboard-insight {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 18px;
+  border: 1px solid #dce9ff;
+  border-radius: 10px;
+  background: #edf4ff;
+  color: #2866db;
+}
+
+.dashboard-insight-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: #dceaff;
+}
+
+.dashboard-insight strong {
+  color: #58739c;
+  font-size: 10px;
+}
+
+.dashboard-insight h3 {
+  margin-top: 6px;
+  color: #244b89;
+  font-size: 14px;
+}
+
+.dashboard-insight p {
+  margin-top: 7px;
+  color: #58739c;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.dashboard-insight p b {
+  color: #244b89;
+}
+
+.success-insight {
+  border-color: #d5eee0;
+  background: #effaf3;
+  color: #159b60;
+}
+
+.success-insight .dashboard-insight-icon {
+  background: #dff5e8;
+}
+
+.success-insight h3 {
+  color: #16794d;
+}
+
+.success-insight p {
+  color: #4e866b;
+}
+
+.success-insight p b {
+  color: #16794d;
+}
+
+.payment-insight {
+  border-color: #e4dcff;
+  background: #f5f2ff;
+  color: #8665d8;
+}
+
+.payment-insight .dashboard-insight-icon {
+  background: #e9e2ff;
+}
+
+.payment-insight h3 {
+  color: #6548b4;
+}
+
+.payment-insight p {
+  color: #75639f;
+}
+
+.payment-insight p b {
+  color: #6548b4;
+}
+
+.dashboard-data-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 13px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #edf0f5;
+  border-radius: 8px;
+  color: #8490a3;
+  background: #fafbfd;
+}
+
+.dashboard-data-note svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.dashboard-data-note p {
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Loading and error states */
+
+.dashboard-state {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  color: #64748b;
+  text-align: center;
+}
+
+.dashboard-state h3 {
+  color: #26334a;
+}
+
+.dashboard-state p {
+  max-width: 450px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.dashboard-state button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 7px;
+  background: #2866db;
+  color: white;
+  cursor: pointer;
+}
+
+.dashboard-error {
+  color: #d65b55;
+}
+
+.dashboard-warning {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff7eb;
+  color: #98631c;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.dashboard-spinner {
+  animation: dashboard-spin 1s linear infinite;
+}
+
+@keyframes dashboard-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive layout */
+
+@media (max-width: 1000px) {
+  .dashboard-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard-insights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-payment-section,
+  .dashboard-contract-section {
+    padding: 16px;
+  }
+
+  .dashboard-payment-chart {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-chart-card {
+    padding: 14px;
+  }
+
+  .dashboard-contract-table th,
+  .dashboard-contract-table td {
+    padding: 12px 10px;
+  }
+}

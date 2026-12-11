@@ -1,0 +1,27 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Git
+.git/
+.gitignore
+
+# Editor files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Reports and documentation not required by the API
+reports/
+docs/
